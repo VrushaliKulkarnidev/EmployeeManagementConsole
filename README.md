@@ -8,11 +8,14 @@ Features:
 - Insert employee record into database
 - Uses parameterized SQL queries
 - SQL Server as backend
+- View employee records from the database
+- Menu-driven console interface
 
 Technologies Used:
 - C#
 - .NET Framework
 - SQL Server
+- ADO.NET
 
 Note:
 Connection string is not included for security reasons.
