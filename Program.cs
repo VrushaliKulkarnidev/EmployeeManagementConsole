@@ -50,9 +50,7 @@ namespace EmployeeApp
                         break;
                 }
             }
-            //Add(connectionString, Name, Email);
-           // View(connectionString, Name, Email);
-           }
+        }
         public static void Add(string connectionString,string Name,string Email)
         {
             try
@@ -166,3 +164,4 @@ namespace EmployeeApp
     }
     
 }
+
